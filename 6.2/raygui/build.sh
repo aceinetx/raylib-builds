@@ -9,7 +9,7 @@ set -epv
 
 # !! The build.sh script assumes you are on x86_64 linux !!
 
-CFLAGS="-xc -c -DRAYGUI_IMPLEMENTATION -I../include -o raygui.o ../include/raygui.h"
+CFLAGS="-xc -c -DRAYGUI_IMPLEMENTATION -I../include -o raygui.o ../include/raygui.h -O3"
 
 zig cc -target x86_64-linux-gnu $CFLAGS
 ar rcs libraygui-linux-x86_64.a raygui.o
