@@ -354,6 +354,8 @@
 #ifndef RAYGUI_H
 #define RAYGUI_H
 
+#define GUI_POINTER_POSITION GuiPointerPosition()
+
 #define RAYGUI_VERSION_MAJOR 5
 #define RAYGUI_VERSION_MINOR 1
 #define RAYGUI_VERSION_PATCH 0
@@ -449,6 +451,8 @@
     #define GUI_KEY_PRESSED(key)    0
     #define GUI_INPUT_KEY           0
 #endif
+
+Vector2 GuiPointerPosition();
 
 //----------------------------------------------------------------------------------
 // Types and Structures Definition
